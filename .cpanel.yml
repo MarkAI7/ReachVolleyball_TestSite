@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/toron002/public_html/wp-content/themes/ipsum/
+    - /bin/rsync -av --delete --exclude='.git' ./ipsum/ $DEPLOYPATH
