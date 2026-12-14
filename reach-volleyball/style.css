@@ -1,0 +1,15 @@
+/*
+Theme Name: REACH Volleyball
+Theme URI: https://reachvolleyball.com/
+Author: REACH Volleyball Club
+Description: Custom theme for REACH Volleyball Club. Includes a News Rolodex on the homepage (tick "Show in Rolodex" on any post), a contributor Photo Gallery page, a ready-to-connect chat assistant, and a menu you can change under Appearance > Menus. See the "REACH Guide" item in the dashboard for plain-English help.
+Version: 1.4.0
+Requires at least: 6.4
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: reach
+*/
+
+/* The real styles live in assets/css/base.css and assets/css/theme.css. */
